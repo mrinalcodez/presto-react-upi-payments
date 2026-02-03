@@ -1,0 +1,20 @@
+{
+    "compilerOptions": {
+        /* Language target */
+        "target": "ES2021",
+        /* Required libs */
+        "lib": [
+            "DOM",
+            "DOM.Iterable",
+            "ES2021"
+        ],
+        /* Module resolution */
+        "moduleResolution": "node",
+        "esModuleInterop": true,
+        /* React JSX */
+        "jsx": "react-jsx",
+        /* Type safety */
+        "strict": true,
+        "skipLibCheck": true
+    }
+}
